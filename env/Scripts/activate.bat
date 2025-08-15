@@ -8,7 +8,11 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
+<<<<<<< HEAD
 set VIRTUAL_ENV=C:\Users\kk\Desktop\social-media-crawler\backend\env
+=======
+set VIRTUAL_ENV=C:\Users\kk\Desktop\social-media-crawler\env
+>>>>>>> 032fd8098eb8bc73f24b3631de02e29ca8ed3e9b
 
 if not defined PROMPT set PROMPT=$P$G
 
